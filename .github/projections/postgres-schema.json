@@ -1,0 +1,24 @@
+{
+  "id": "postgres-schema",
+  "title": "Postgres schema (migrations)",
+  "extractor": {
+    "sources": [
+      ".github/projections/postgres-schema/extract.py"
+    ],
+    "access": "files",
+    "command": [
+      "python3",
+      ".github/projections/postgres-schema/extract.py"
+    ]
+  },
+  "renderer": "database",
+  "execution": {
+    "scope": [
+      "migrations"
+    ],
+    "determinism": "pure"
+  },
+  "relevance": [
+    "migrations/*.sql"
+  ]
+}

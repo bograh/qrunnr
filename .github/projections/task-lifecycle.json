@@ -1,0 +1,46 @@
+{
+  "id": "task-lifecycle",
+  "title": "Task lifecycle (per storage backend)",
+  "extractor": {
+    "sources": [
+      ".github/projections/task-lifecycle/extract.go"
+    ],
+    "access": "files",
+    "command": [
+      "go",
+      "run",
+      ".github/projections/task-lifecycle/extract.go"
+    ]
+  },
+  "renderer": "graph",
+  "execution": {
+    "environment": [
+      "HOME",
+      "USERPROFILE",
+      "APPDATA",
+      "LOCALAPPDATA",
+      "XDG_CACHE_HOME",
+      "XDG_CONFIG_HOME",
+      "GOPATH",
+      "GOCACHE",
+      "GOMODCACHE"
+    ],
+    "timeoutMs": 120000,
+    "scope": [
+      "internal/model",
+      "internal/storage/memory",
+      "internal/storage/postgres"
+    ],
+    "determinism": "environmental"
+  },
+  "relevance": [
+    "internal/model/**",
+    "internal/storage/memory/task_store.go",
+    "internal/storage/postgres/task_store.go"
+  ],
+  "presentation": {
+    "rendererOptions": {
+      "icon": "/data/icon"
+    }
+  }
+}

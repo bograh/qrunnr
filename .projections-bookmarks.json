@@ -1,0 +1,62 @@
+{
+  "format": "projections.bookmarks",
+  "version": 0,
+  "bookmarks": [
+    {
+      "id": "go-dependencies-36555941",
+      "title": "Add structured logging, panic recovery, Prometheus metrics, and health checks",
+      "projectionId": "go-dependencies",
+      "before": "f640424c38d1a19475902944ee643fb8af45ce1f",
+      "after": "3655594148b4bf6053dcf7cab8c06e8ba7f9ddaf"
+    },
+    {
+      "id": "go-dependencies-23d0e823",
+      "title": "Wire runtime stores and service loops",
+      "projectionId": "go-dependencies",
+      "before": "f4ecd2bddac78e2c034a0e0f526ec82e3add12b1",
+      "after": "23d0e8231f218c848e4c4e8be7a595da35214f7c"
+    },
+    {
+      "id": "go-dependencies-9cfe41f1",
+      "title": "Add TaskForge scaffold and Docker setup",
+      "projectionId": "go-dependencies",
+      "before": "245fba5546387148ce54cfc2aa0a17071049680e",
+      "after": "9cfe41f199be4a7d26539b72b242fa07eb2e5028"
+    },
+    {
+      "id": "api-surface-36555941",
+      "title": "Add structured logging, panic recovery, Prometheus metrics, and health checks",
+      "projectionId": "api-surface",
+      "before": "f640424c38d1a19475902944ee643fb8af45ce1f",
+      "after": "3655594148b4bf6053dcf7cab8c06e8ba7f9ddaf"
+    },
+    {
+      "id": "api-surface-c7d16f29",
+      "title": "Expose active worker status",
+      "projectionId": "api-surface",
+      "before": "70ce22ef1786ba5540ad6a982348ac7db626ae44",
+      "after": "c7d16f29e141ef5f844a399e792a65aa302267a6"
+    },
+    {
+      "id": "api-surface-b4c9339b",
+      "title": "Replay dead-letter tasks",
+      "projectionId": "api-surface",
+      "before": "8445ce75f9c6d16fba57f585599f46b1bc473ca7",
+      "after": "b4c9339b0f06b995b22b8cb05b463f5ce3db56f2"
+    },
+    {
+      "id": "task-lifecycle-f640424c",
+      "title": "Fix task dispatch bugs and share one store contract",
+      "projectionId": "task-lifecycle",
+      "before": "a7764317a854965b1bc559f42fe058284d04d796",
+      "after": "f640424c38d1a19475902944ee643fb8af45ce1f"
+    },
+    {
+      "id": "postgres-schema-a7764317",
+      "title": "Add embedded migrations with worker and task history tables",
+      "projectionId": "postgres-schema",
+      "before": "9b06185ee6b59a338cf6f509d92dd3ac7c357e51",
+      "after": "a7764317a854965b1bc559f42fe058284d04d796"
+    }
+  ]
+}
