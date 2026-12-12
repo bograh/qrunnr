@@ -1,0 +1,45 @@
+{
+  "id": "api-surface",
+  "title": "REST API \u2192 store ports",
+  "extractor": {
+    "sources": [
+      ".github/projections/api-surface/extract.go"
+    ],
+    "access": "files",
+    "command": [
+      "go",
+      "run",
+      ".github/projections/api-surface/extract.go"
+    ]
+  },
+  "renderer": "architecture",
+  "execution": {
+    "environment": [
+      "HOME",
+      "USERPROFILE",
+      "APPDATA",
+      "LOCALAPPDATA",
+      "XDG_CACHE_HOME",
+      "XDG_CONFIG_HOME",
+      "GOPATH",
+      "GOCACHE",
+      "GOMODCACHE"
+    ],
+    "timeoutMs": 120000,
+    "scope": [
+      "internal/api"
+    ],
+    "determinism": "environmental"
+  },
+  "relevance": [
+    "internal/api/router/**",
+    "internal/api/handlers/**"
+  ],
+  "presentation": {
+    "rendererOptions": {
+      "icon": "/data/icon",
+      "colorBy": "/data/wiredTo",
+      "subtitle": "/data/handler"
+    }
+  }
+}
